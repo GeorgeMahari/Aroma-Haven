@@ -6,8 +6,13 @@ import FilterBar from './components/FilterBar';
 import ProductGrid from './components/ProductGrid';
 import ProductModal from './components/ProductModal';
 import Footer from './components/Footer';
-import { products } from './data';
+const [products, setProducts] = useState<Product[]>([]);
+const [loading, setLoading] = useState(true);
 import { Product, CartItem, SortOption } from './types';
+
+const axios = require('axios');
+axios.get('https://fakestoreapi.com/products')
+  .then(response => console.log(response.data));
 
 const App: React.FC = () => {
   // Products State
@@ -117,7 +122,9 @@ const App: React.FC = () => {
             </div>
           </div>
         </section>
+        
       </main>
+
 
       <Footer />
 
