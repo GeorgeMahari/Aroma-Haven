@@ -22,7 +22,7 @@ export const products: Product[] = [
     origin: "Columbia",
     intensity: 4,
     weight: "500g",
-    image: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 3,
@@ -88,7 +88,7 @@ export const products: Product[] = [
     origin: "Japonia",
     intensity: 4,
     weight: "30g",
-    image: "https://images.unsplash.com/photo-1582793988951-9aed55099991?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 9,
@@ -132,7 +132,7 @@ export const products: Product[] = [
     origin: "India",
     intensity: 2,
     weight: "50g",
-    image: "https://images.unsplash.com/photo-1544787210-2211d64b329b?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 13,
@@ -143,7 +143,7 @@ export const products: Product[] = [
     origin: "Egipt",
     intensity: 1,
     weight: "50g",
-    image: "https://images.unsplash.com/photo-1573152136009-41e9759714eb?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1563911892437-1feda0179e1b?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 14,
@@ -154,7 +154,7 @@ export const products: Product[] = [
     origin: "Maroc",
     intensity: 2,
     weight: "50g",
-    image: "https://images.unsplash.com/photo-1615485245453-61908404899c?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?auto=format&fit=crop&q=80&w=800"
   },
   {
     id: 15,
@@ -165,6 +165,6 @@ export const products: Product[] = [
     origin: "Africa de Sud",
     intensity: 3,
     weight: "100g",
-    image: "https://images.unsplash.com/photo-1563911892437-1feda0179e1b?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&q=80&w=800"
   }
 ];
