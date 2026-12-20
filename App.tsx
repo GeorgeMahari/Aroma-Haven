@@ -1,18 +1,13 @@
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
 import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
 import FilterBar from './components/FilterBar';
 import ProductGrid from './components/ProductGrid';
 import ProductModal from './components/ProductModal';
 import Footer from './components/Footer';
-const [products, setProducts] = useState<Product[]>([]);
-const [loading, setLoading] = useState(true);
+import { products } from './data';
 import { Product, CartItem, SortOption } from './types';
-
-const axios = require('axios');
-axios.get('https://fakestoreapi.com/products')
-  .then(response => console.log(response.data));
 
 const App: React.FC = () => {
   // Products State
