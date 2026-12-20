@@ -98,7 +98,7 @@ const App: React.FC = () => {
           <div className="container mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center gap-16">
             <div className="md:w-1/2">
               <img 
-                src="https://images.unsplash.com/photo-1447933630913-bb7991290e65?auto=format&fit=crop&q=80&w=1200" 
+                src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=1200" 
                 alt="Despre noi" 
                 className="rounded-3xl shadow-2xl"
               />
